@@ -1,4 +1,4 @@
-Distant Object Enhancement bis
+Distant Object Enhancement /L
 ------------------------------
 
 # In-Game Options:
